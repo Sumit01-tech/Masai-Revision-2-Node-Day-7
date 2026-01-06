@@ -1,0 +1,24 @@
+{
+  "name": "masai-revision-2-node-day-7",
+  "version": "1.0.0",
+  "description": "1. What is Express.js? Why use it over plain Node.js?\r --> Express.js is a minimal, flexible web framework built on top of Node.js that simplifies building APIs and web servers.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sumit01-tech/Masai-Revision-2-Node-Day-7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sumit01-tech/Masai-Revision-2-Node-Day-7/issues"
+  },
+  "homepage": "https://github.com/Sumit01-tech/Masai-Revision-2-Node-Day-7#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
